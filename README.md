@@ -1,6 +1,6 @@
 # CAFÉX | Wholesale and retail preview
 
-Open index.html in a browser. The page uses plain HTML, CSS and JavaScript. The fonts and pictures are local. No installation or server is needed.
+Open index.html in a browser. The page uses plain HTML, CSS and JavaScript. The fonts and pictures are local. For directory links, run `python3 -m http.server 8080` from the project root and open http://localhost:8080/.
 
 ## What to try
 
@@ -8,8 +8,9 @@ Open index.html in a browser. The page uses plain HTML, CSS and JavaScript. The 
 - Wholesale login opens a simulated approved buyer account. Add a third case to see the example case rate change. Review and edit the draft, then exit the account to clear it.
 - Shop lets visitors switch between coffee and merchandise. The retail bag and wholesale draft stay separate.
 - Cultura includes the CAFÉX story, event photos and an event inquiry.
+- Open events/index.html for the full lineup. The three detail pages are events/cafeton/index.html, events/pop-ups/index.html and events/after-dark/index.html. They use events.css with the shared styles, menu, gallery and demo dialogs. Use a static server for directory links.
 
-The forms never send data. No credentials, buyer records, orders or payments are collected. Reloading the page clears the demo. All sample prices are public examples. Never insert confidential prices in these files. The coffee and merchandise mockups, names, sizes and public wholesale examples need approval before launch.
+The forms never send data. No credentials, buyer records, orders or payments are collected. When browser storage is available, only preview items and the order view persist within the tab so visitors can browse event pages without losing a draft. All sample prices are public examples. Never insert confidential prices in these files. The coffee and merchandise mockups, names, sizes and public wholesale examples need approval before launch.
 
 ## Editing
 

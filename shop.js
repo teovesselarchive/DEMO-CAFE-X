@@ -8,7 +8,30 @@
     if (cls) el.className = cls;
     return el;
   };
+  // Keep preview items in this tab when navigating to event pages.
   const retail = new Map();
+  const bagKey = 'cafex.demo.bag.v1';
+  const assetRoot = new URL('assets/',document.currentScript.src);
+  function restoreBag(){
+    try {
+      const entries=JSON.parse(sessionStorage.getItem(bagKey)||'[]');
+      if(!Array.isArray(entries))return;
+      retail.clear();
+      for(const {title,desc,qty,photo} of entries){
+        if(typeof title!=='string'||typeof desc!=='string'||!Number.isInteger(qty)||qty<1||qty>99)continue;
+        if(!/^cx-product-(?:[1-9]|1[0-2])\.webp$/.test(photo))continue;
+        const img=new Image();
+        img.src=new URL(photo,assetRoot).href;
+        retail.set(title+' '+desc,{title,desc,qty,img});
+      }
+    } catch {} // Browser storage can be disabled.
+  }
+  function saveBag(){
+    try {
+      const entries=Array.from(retail.values(),({title,desc,qty,img})=>({title,desc,qty,photo:img.src.split('/').pop()}));
+      sessionStorage.setItem(bagKey,JSON.stringify(entries));
+    } catch {}
+  }
   const selection = find('#selection');
   const samples = find('[data-samples]');
   let activeProduct;
@@ -46,7 +69,7 @@
       find('#'+btn.dataset.show).hidden = !active;
     });
   }));
-  find('[data-shop-coffee]').addEventListener('click',()=>find('[data-show="coffee"]').click());
+  find('[data-shop-coffee]')?.addEventListener('click',()=>find('[data-show="coffee"]').click());
   function sampleFields() {
     const on = samples.checked;
     const box = find('[data-shipping]');
@@ -143,6 +166,7 @@
   selection.elements.quantity.addEventListener('input',e=>e.target.setCustomValidity(''));
   find('#product').addEventListener('close',()=>selection.elements.quantity.setCustomValidity(''));
   function renderBag(focusKey,action) {
+    saveBag();
     const list=find('.bag-list');
     list.replaceChildren();
     let count=0, focusTarget;
@@ -174,7 +198,7 @@
     if(focusKey)(focusTarget&&!focusTarget.disabled?focusTarget:find('#bag .pill')).focus({preventScroll:true});
   }
   // Keep the two customer paths distinct, even when changing collections.
-  find('[data-merch-jump]').addEventListener('click',()=>find('[data-show="merch"]').click());
+  find('[data-merch-jump]')?.addEventListener('click',()=>find('[data-show="merch"]').click());
   all('[data-buy-drip]').forEach(button=>button.addEventListener('click',()=>{
     if(find('[data-buyer]').dataset.stage!=='login'){show('buyer',button);return;}
     const previous=find('dialog[open]')?opener:button;
@@ -182,15 +206,15 @@
     opener=previous;
   }));
   const topics={
-    events:['Cafetón dates','Hear about the next coffee party, pop-up or After Dark gathering.'],
+    events:['Event dates','Hear about the next coffee party, pop-up or After Dark gathering.'],
     subscriptions:['Coffee subscriptions','Join the waitlist for the first CAFÉX coffee deliveries.'],
     rewards:['CAFÉX Rewards','Get a heads-up when the rewards program opens.']
   };
   all('[data-list]').forEach(button=>button.addEventListener('click',()=>{
     const modal=find('#list');
     const [title,intro]=topics[button.dataset.list];
-    find('h2',modal).textContent=title;
-    find('[data-topic-desc]',modal).textContent=intro;
+    find('h2',modal).textContent=button.dataset.topicTitle || title;
+    find('[data-topic-desc]',modal).textContent=button.dataset.topicText || intro;
     const form=find('form',modal);
     form.reset();
     form.hidden=false;
@@ -237,22 +261,28 @@
   },{passive:true});
   frame.addEventListener('touchcancel',()=>{startX=null});
   // Only expose reviews once real, approved quotes have been added.
-  find('#reviews').hidden=!find('[data-review-list] blockquote');
+  if(find('#reviews')) find('#reviews').hidden=!find('[data-review-list] blockquote');
   const buyer=find('[data-buyer]');
   let paused=false;
+  const pausedKey='cafex.demo.retail';
+  function loadMode(){
+    try { paused=buyer.dataset.stage!=='login' && sessionStorage.getItem(pausedKey)==='1'; } catch {}
+  }
   const dripLabels=all('[data-buy-drip]').map(b=>b.innerHTML);
   const syncAccount=()=>{
+    if(buyer.dataset.stage==='login') paused=false;
+    try { sessionStorage.setItem(pausedKey,paused?'1':'0'); } catch {}
     const active=buyer.dataset.stage!=='login'&&!paused;
-    find('#retail-switch').hidden=!active;
+    if(find('#retail-switch')) find('#retail-switch').hidden=!active;
     find('.login').firstChild.textContent=active?'Quick order ':paused?'Resume order ':'Wholesale login ';
     find('.bag-link').hidden=active;
     find('#account-note').hidden=!active;
     all('[data-product]').forEach(button=>button.disabled=active);
     find('#selection').hidden=active;
     all('[data-buy-drip]').forEach((b,i)=>b.innerHTML=active?'Open quick order':dripLabels[i]);
-    find('#regulars').hidden=active;
+    if(find('#regulars')) find('#regulars').hidden=active;
   };
-  find('[data-retail]').addEventListener('click',()=>{
+  find('[data-retail]')?.addEventListener('click',()=>{
     paused=true;
     syncAccount();
     find('[data-show][aria-pressed="true"]').focus({preventScroll:true});
@@ -260,6 +290,14 @@
   all('[data-open="buyer"]').forEach(button=>button.addEventListener('click',()=>{
     if(paused){paused=false;syncAccount();}
   }));
+  function syncPage(){
+    restoreBag();
+    renderBag();
+    loadMode();
+    syncAccount();
+  }
+  syncPage();
+  window.addEventListener('pageshow',event=>{if(event.persisted)syncPage()});
   new MutationObserver(syncAccount).observe(buyer,{attributes:true,attributeFilter:['data-stage']});
 
 })();

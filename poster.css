@@ -543,3 +543,9 @@ details p{color:var(--ink);font-size:clamp(16px,1.18vw,23px);line-height:1.55;ma
  .chapter-links .under{font-size:15px;gap:5px}
 }
 @media(max-width:375px){.chapter-links .arrow{display:none}}
+
+/* Explore CAFÉX links */
+.fiesta-head .all-events{margin-top:1.1em;color:var(--paper);gap:.6em}
+.snapshots h3 .arrow{height:.78em;width:.8em;transform:rotate(-30deg);color:var(--sun)}
+.snapshots h3 a:hover,.snapshots h3 a:focus-visible{color:var(--sun)}
+.snapshots h3 a:hover .arrow{transform:translate(2px,-2px) rotate(-30deg)}

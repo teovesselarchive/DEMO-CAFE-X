@@ -1,15 +1,29 @@
-"""Verify the two GitHub Pages sources and every local asset."""
+"""Verify both static sources, including nested event routes."""
 import re
+from posixpath import dirname, join, normpath
 from build import ROOT, FILES
 for name in FILES:
     if (ROOT/name).read_bytes() != (ROOT/'dist'/name).read_bytes():
         raise SystemExit('Outdated dist file: '+name)
-html=(ROOT/'index.html').read_text()
-for item in re.findall(r'(?:src|href)="([^"#]+)"',html)+re.findall(r'url\("([^"]+)"\)',(ROOT/'poster.css').read_text()):
-    if item.startswith("https://"):
-        continue
-    assert item in FILES,item
-assert html.count('<h1 ')==1
-assert len(re.findall('<a ',html.split('<nav ')[1].split('</nav>')[0]))==3
-assert 'type="password"' not in html
+pages = ['index.html'] + [p for p in FILES if p.startswith('events/') and p.endswith('.html')]
+for page in pages:
+    html = (ROOT/page).read_text()
+    for item in re.findall(r'(?:src|href)="([^"]+)"', html):
+        if item.startswith(('https://','mailto:','tel:')):
+            continue
+        path, _, fragment = item.partition('#')
+        path = path.split('?',1)[0]
+        target = normpath(join(dirname(page), path)) if path else page
+        if path.endswith('/'):
+            target = normpath(join(target, 'index.html'))
+        assert target in FILES, (page, item, target)
+        if fragment:
+            assert 'id="'+fragment+'"' in (ROOT/target).read_text(), (page,item)
+    assert html.count('<h1 ')==1, page
+    assert len(re.findall('<a ',html.split('<nav ')[1].split('</nav>')[0]))==3, page
+    assert 'type="password"' not in html
+    assert 'data-list="events"' in html and 'data-open="event"' in html and 'data-shot=' in html
+for sheet in ['poster.css','events.css','buyer.css']:
+    for item in re.findall(r'url\("([^"]+)"\)',(ROOT/sheet).read_text()):
+        assert item in FILES, item
 print('Static files and links verified.')

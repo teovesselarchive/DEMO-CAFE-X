@@ -1,4 +1,4 @@
-"""Copy the editable homepage and its dependencies into the static preview."""
+"""Copy the editable pages and its dependencies into the static preview."""
 from pathlib import Path
 from shutil import copyfile
 ROOT=Path(__file__).resolve().parents[1]
@@ -41,6 +41,15 @@ FILES=[
   "buyer.css",
   "buyer.js",
   "index.html",
+  "events/index.html",
+  "events/cafeton/index.html",
+  "events/pop-ups/index.html",
+  "events/after-dark/index.html",
+  "events.css",
+  "assets/images/gallery-4.webp",
+  "assets/images/gallery-10.webp",
+  "assets/images/gallery-12.webp",
+  "assets/images/gallery-7.webp",
   "poster.css",
   "shop.js",
   "menu/index.html",
