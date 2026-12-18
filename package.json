@@ -2,7 +2,7 @@
   "name": "vessel-archive-cafe-x-demo",
   "version": "1.0.0",
   "private": true,
-  "description": "CAFÉX redesign concept by Vessel Archive",
+  "description": "CAFÉX wholesale and retail prototype by Vessel Archive",
   "scripts": {
     "build": "python3 scripts/build.py",
     "check": "python3 scripts/check.py",

@@ -1,75 +1,31 @@
-# CAFÉX / Vessel Archive
+# CAFÉX | Wholesale and retail preview
 
-A complete, responsive redesign concept for [hechoencafex.com](https://www.hechoencafex.com/), created by Vessel Archive. Static HTML, CSS, and JavaScript, with locally stored photography and fonts. No runtime dependencies, API keys, accounts, or paid services required.
+Open index.html in a browser. The page uses plain HTML, CSS and JavaScript. The fonts and pictures are local. No installation or server is needed.
 
-## Preview
+## What to try
 
-The ready-to-host website is available in both the repository root and `dist/`. The root copy supports GitHub Pages' default branch publishing.
+- Wholesale opens the trade section. Try the application and sample request with fictional details. Shipping information only appears for samples.
+- Wholesale login opens a simulated approved buyer account. Add a third case to see the example case rate change. Review and edit the draft, then exit the account to clear it.
+- Shop lets visitors switch between coffee and merchandise. The retail bag and wholesale draft stay separate.
+- Cultura includes the CAFÉX story, event photos and an event inquiry.
 
-```sh
-python3 -m http.server 8080 --directory dist
-```
+The forms never send data. No credentials, buyer records, orders or payments are collected. Reloading the page clears the demo. All sample prices are public examples. Never insert confidential prices in these files. The coffee and merchandise mockups, names, sizes and public wholesale examples need approval before launch.
 
-Open `http://localhost:8080`. Do not open the HTML directly with `file://` if you want to test routes consistently.
+## Editing
 
-## Edit and build
+Edit index.html for copy and product options. Poster styling and responsive rules live in poster.css. Shop interactions and forms use shop.js. The order preview uses buyer.css and buyer.js. The archived restaurant design is on the archive/restaurant-ed244ec branch of teovesselarchive/DEMO-CAFE-X.
 
-```sh
-python3 scripts/build.py
-python3 scripts/check.py
-```
+## Later Shopify port
 
-- `scripts/build.py`: shared layout and page content
-- `styles.css`: responsive layout, color, typography, and motion
-- `app.js`: menu search, filters, gallery viewer, navigation, and email drafts
-- `data/menu.json`: all 76 menu items, with source-listed prices
-- `assets/`: local images and fonts
-- `dist/`: generated website; committed for easy static hosting
+Keep the header and footer shared. Move the photo opener, trade invitation, product shelf, origin story and event gallery into distinct editable theme sections. Give each section its own heading, media and link settings. Retain the three main navigation anchors.
 
-Python 3.9 or newer is sufficient. `npm run build`, `npm run check`, and `npm run dev` are optional aliases if Node is installed.
+Replace the demo product data, local bag and forms with actual catalog variants, cart, checkout, approved application and event workflows. Replace the simulated wholesale account and all static rates with authenticated customer access and buyer-specific pricing. Confirm the current sourcing, products, rates, imagery and event details with CAFÉX before launch. No Shopify store connection is included here.
 
-## Pages and interactions
+## Credits
 
-| Route | Experience |
-| --- | --- |
-| `/` | Photographic homepage, category links, concha feature, story, community, visit information |
-| `/ourstory/` | Mexican heritage, coffee origins, drinks, baking, and canned offerings |
-| `/menu/` | 76 items in 8 categories, instant search, accent-insensitive matching, empty state |
-| `/gallery/` | 17 original photographs, keyboard-accessible lightbox |
-| `/contact-10/` | Contact details, hours, directions, email draft form, catering prefill |
-| `/shop/` | Coming-soon shop with email notification request |
-| `/category/all-products/` | Compatible legacy shop URL |
-| `/404.html` | Custom missing-page screen |
+Design reference, original still life, logo, barista, drink and event photography come from the CAFÉX project and the previous DEMO-CAFE-X website. Packaging and merchandise artwork come from the earlier prototype. Rights remain with their owners. The café story draws on the previous Our Story page. Its Nayarit roast is described in the context of the Sacramento café.
 
-One committed café palette; no theme switch. Motion respects reduced-motion preferences. Main content and links work without JavaScript.
+Fraunces and DM Sans are bundled under the SIL Open Font License. Both licenses are in assets.
 
-## Hosting
 
-Upload the contents of `dist/` to any static host. Keep the directory structure intact. Relative paths work at the domain root and under a repository subpath such as `/DEMO-CAFE-X/`.
-
-For GitHub Pages, choose **Deploy from a branch**, **main**, and **/(root)** in repository Settings → Pages. The generated root `index.html` loads the redesigned homepage instead of the README, and `.nojekyll` keeps the site static. Once branch publishing is enabled, commits to `main` update the live demo automatically.
-
-Alternatively, select **GitHub Actions** as the Pages source and run the included manual `Publish GitHub Pages` workflow, which publishes `dist/`. Use one publishing mode at a time. The private repository may require a GitHub plan that supports Pages.
-
-For Netlify, use `dist` as the publish directory and leave the build command empty. For other hosts, use their static directory upload or deploy `dist` directly. Configure the host to serve `404.html` with HTTP 404 for unknown routes, rather than sending missing routes to the homepage.
-
-## Demo boundaries
-
-- Ordering opens Café X’s existing Toast ordering destination. No transactions are processed in this demo.
-- Contact and shop notification forms prepare a message in the visitor’s email application. They do not claim to submit a message or create a mailing-list subscription. Connect a form or email service before using them as production lead capture.
-- The original `/shop` says “coming soon.” The separate Wix catalog contains generic “I'm a product” template entries. These are intentionally represented by the same coming-soon shop, without invented merchandise or checkout.
-- Wix member login and the unused cart are not reproduced; no account or cart backend is implied.
-- Menu prices and opening hours are taken from the source website and may change. Confirm them with the business before launch. Missing source prices remain blank.
-- This concept uses `noindex,nofollow` and a disallowing `robots.txt`. Remove these only when the business approves a production launch.
-
-## Assets and credits
-
-Original logo, food and drink photography, and event images come from the supplied Café X website. See `data/asset-sources.json`. Their rights remain with their respective owners; confirm permission before broader production use. The redesign does not claim ownership of Café X’s brand or photos.
-
-Fraunces and DM Sans are distributed under the SIL Open Font License; license texts are included in `assets/fonts/`. Images are compressed as WebP, with small menu thumbnails. Fonts are self-hosted, with no Google Fonts runtime request.
-
-## Design direction
-
-An original Mexican café poster direction: clay red, cream, concha pink, marigold, expressive Fraunces lettering, and Café X’s own food and community photography. See `DESIGN.md` for the outside reference research and decisions. No Vessel Archive or Camp Cove signature elements, theme controls, or agency marks are used on the site.
-
-The original Café X logo, source routes, complete menu, and real offerings remain intact. Motion is limited to a short hero entrance and purposeful hover responses, with reduced-motion support.
+The root files and dist mirror are both ready for GitHub Pages. Use the root version as the source. Run npm run build to refresh dist and npm run check to compare the copies. No dependencies are required beyond Python 3.
