@@ -6,6 +6,8 @@ for name in FILES:
         raise SystemExit('Outdated dist file: '+name)
 html=(ROOT/'index.html').read_text()
 for item in re.findall(r'(?:src|href)="([^"#]+)"',html)+re.findall(r'url\("([^"]+)"\)',(ROOT/'poster.css').read_text()):
+    if item.startswith("https://"):
+        continue
     assert item in FILES,item
 assert html.count('<h1 ')==1
 assert len(re.findall('<a ',html.split('<nav ')[1].split('</nav>')[0]))==3

@@ -28,4 +28,13 @@ Design reference, original still life, logo, barista, drink and event photograph
 Fraunces and DM Sans are bundled under the SIL Open Font License. Both licenses are in assets.
 
 
-The root files and dist mirror are both ready for GitHub Pages. Use the root version as the source. Run npm run build to refresh dist and npm run check to compare the copies. No dependencies are required beyond Python 3.
+## Raíces edition
+
+The two paths on the opening photo jump directly to wholesale and retail. The story begins with growers and processing in Nayarit. The next chapters follow a café de olla to Sacramento, explore day parties and After Dark, and include an eleven-image gallery. Use the arrow keys, swipe, or select a photo. The drip bag guide, contact, waitlists and newsletter are local simulations. Programs marked coming soon have no confirmed launch dates. No upcoming events, supplier names, customer quotes or production terms have been invented. The review section stays hidden until approved quotes are supplied.
+
+## Editorial references
+
+- [Alan Jiménez’s interview with ICSC](https://www.icsc.com/news-and-views/icsc-exchange/opening-a-brick-and-mortar-franchise-location) and [the town of Nochistlán](https://vive.nochistlan.gob.mx/) inform the owner’s background and the nopal connection.
+- [The Sacramento Metro Chamber](https://business.metrochamber.org/active-member-directory/Details/con-azucar-cafe-4288621) lists the owner. The original CAFÉX Our Story page in the restaurant archive identifies the café’s Nayarit roast. No current wholesale origin is implied.
+- [Nayarit’s economic development office](https://economia.nayarit.gob.mx/entrega-de-la-declaratoria-de-denominacion-de-origen-cafe-nayarit/) gives the statewide producer count. [Mexico’s Diario Oficial](https://sidof.segob.gob.mx/notas/docFuente/5781320) documents how coffee cherries are harvested, dried, processed and sold in local markets. The landscape is an original regional illustration.
+- [Cafetón](https://www.cafeton.com/about), the supplied CAFÉX events brief, the [archived public announcements](https://www.bakerias.com/US/Sacramento/1026225340564327/CAF%C3%89X) and the original café gallery inform the events section.

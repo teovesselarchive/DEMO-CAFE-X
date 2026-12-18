@@ -3,6 +3,16 @@ from pathlib import Path
 from shutil import copyfile
 ROOT=Path(__file__).resolve().parents[1]
 FILES=[
+  "assets/canned.webp",
+  "assets/cx-cans.webp",
+  "assets/cx-coffee.webp",
+  "assets/cx-crew.webp",
+  "assets/cx-event.webp",
+  "assets/cx-familia.webp",
+  "assets/cx-night.webp",
+  "assets/cx-party.webp",
+  "assets/cx-pop.webp",
+  "assets/nayarit.svg",
   "assets/caf-de-olla.webp",
   "assets/cx-cafeton.webp",
   "assets/cx-product-1.webp",
