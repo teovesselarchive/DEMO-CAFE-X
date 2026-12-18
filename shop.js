@@ -77,7 +77,7 @@
     const address = find('textarea',box);
     address.disabled = !on;
     address.required = on;
-    find('#apply-head').textContent = on ? 'Coffee samples' : 'Wholesale';
+    find('#apply-head').textContent = on ? 'Coffee samples' : 'Wholesale beans';
     find('#apply [type="submit"]').firstChild.textContent = on ? 'Preview request ' : 'Preview application ';
   }
   samples.addEventListener('change',sampleFields);
@@ -98,6 +98,10 @@
     if(id==='contact'){
       const contact=find('#contact form');
       contact.reset();
+      if(btn.dataset.topic)contact.elements.topic.value=btn.dataset.topic;
+      const cans=btn.dataset.topic==='The Cannery';
+      find('#contact-title').textContent=cans?'The Cannery':'Talk to CAFÉX.';
+      contact.elements.message.placeholder=cans?'What would you like to know about our canned drinks?':'';
       contact.hidden=false;
       find('#contact [data-form-status]').hidden=true;
     }

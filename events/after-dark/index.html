@@ -6,11 +6,11 @@
   <meta name="robots" content="noindex,nofollow">
   <meta name="theme-color" content="#fff3dc">
   <title>After Dark | CAFÉX Events</title>
-  <meta name="description" content="When the coffee rush wound down on K Street, Sacramento’s artists, makers and small business owners pulled up a chair.">
+  <meta name="description" content="After Dark brings Sacramento’s artists, makers and small business owners together for an evening of conversation.">
   <link rel="icon" href="../../assets/logo.png">
-  <link rel="stylesheet" href="../../poster.css?v=event1">
+  <link rel="stylesheet" href="../../poster.css?v=beans1">
   <link rel="stylesheet" href="../../buyer.css">
-  <link rel="stylesheet" href="../../events.css">
+  <link rel="stylesheet" href="../../events.css?v=beans1">
 </head>
 <body id="top" class="event-site after-dark">
   <a class="skip" href="#main">Skip to content</a>
@@ -37,7 +37,7 @@
         <div class="event-intro">
           <p class="label"><svg aria-hidden="true" class="flower"><use href="#flower"/></svg> Sacramento after hours</p>
           <h1 id="event-title">After<br><em>Dark.</em></h1>
-          <p class="event-summary">When the coffee rush wound down on K Street, Sacramento’s artists, makers and small business owners pulled up a chair.</p>
+          <p class="event-summary">After Dark brings Sacramento’s artists, makers and small business owners together for an evening of conversation.</p>
           <div class="actions"><button class="pill" data-list="events" data-topic-title="After Dark dates" data-topic-text="Hear when the next CAFÉX After Dark gathering is announced.">Get After Dark dates <svg aria-hidden="true" class="arrow"><use href="#arrow"/></svg></button><button class="under" data-open="event">Book CAFÉX</button></div>
         </div>
       </div>
@@ -46,8 +46,8 @@
       <path fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" d="M35 72q6 6 13-1m-2 15q6 12 20 10"/></svg></div>
     </section>
     <section class="event-note" aria-labelledby="recap">
-      <h2 id="recap">After hours <em>on K Street.</em></h2>
-      <div><p>At the original CAFÉX on 7th and K, the person next to you in the morning coffee line might also be the artist behind a neighborhood mural or the owner of a shop down the block.</p><p>After Dark gave people time to introduce themselves, talk through a new idea and get to know the neighbors behind the work.</p></div>
+      <h2 id="recap">Where <em>it started.</em></h2>
+      <div><p>After Dark began at our original café on 7th &amp; K. The person next to you in the morning coffee line might have painted a mural nearby or owned the shop down the block.</p><p>The idea was simple. Give people a whole evening to finish the conversations they started over coffee. Check the next event announcement for the location.</p></div>
     </section>
     <section class="event-roll" aria-labelledby="roll">
       <div class="roll-head">
@@ -84,6 +84,7 @@
   <footer class="site-end">
     <div class="footer-brand"><img src="../../assets/logo.png" width="80" height="80" alt="CAFÉX" loading="lazy"><span><strong>CAFÉX</strong><br>Energía Mexicana.</span></div>
     <div class="help-links">
+      <a href="../../cannery/">The Cannery</a><a href="../../events/">Events</a>
       <button data-open="help">FAQ</button><button data-open="contact">Contact</button><a href="https://www.tiktok.com/@hechoencafex" target="_blank" rel="noopener noreferrer">TikTok</a><a href="#top">Back to top <svg aria-hidden="true" class="arrow"><use href="#arrow"/></svg></a>
     </div>
     <small>© CAFÉX · Sacramento, CA</small>
@@ -237,14 +238,18 @@
   <dialog id="apply" aria-labelledby="apply-head">
     <button type="button" class="dismiss" aria-label="Close" data-close><svg width="22" height="22" aria-hidden="true"><use href="#close"/></svg></button>
     <div class="inside">
-      <h2 id="apply-head">Wholesale</h2>
+      <h2 id="apply-head">Wholesale beans</h2>
       <form class="entry" data-local>
         <label>Business name<input required maxlength="100" name="business" autocomplete="organization"></label>
         <div class="pair">
           <label>Your name<input required maxlength="100" name="name" autocomplete="name"></label>
           <label>Work email<input type="email" required name="email" autocomplete="email"></label>
         </div>
-        <label>What do you need?<textarea rows="2" name="message" placeholder="Coffee format, monthly volume or private label"></textarea></label>
+        <div class="pair">
+          <label>Coffee format<select name="format"><option>Whole beans</option><option>Ground coffee</option><option>Drip bags</option><option>Multiple formats</option><option>Help me choose</option></select></label>
+          <label>Weekly volume<input name="volume" type="text" maxlength="60" placeholder="e.g. 30 lb or 400 cups"></label>
+        </div>
+        <label>What do you brew?<textarea rows="2" name="message" placeholder="Tell us about your espresso, batch brew or other coffee needs."></textarea></label>
         <label class="check"><input type="checkbox" data-samples name="samples">I’d like coffee samples</label>
         <div class="pair"><label class="check"><input type="checkbox" name="private-label">Private label</label>
           <label class="check"><input type="checkbox" name="packaging">Custom packaging</label></div>
@@ -268,7 +273,7 @@
             <label>Quantity<input name="quantity" value="1" type="number" inputmode="numeric" min="1" max="99" step="1" required></label>
             <button class="pill" type="submit">Add to bag <svg aria-hidden="true" class="arrow"><use href="#arrow"/></svg></button>
           </div>
-          <p class="fine">Preview only. Retail prices and checkout are pending.</p>
+          <p class="fine">Preview only. Online prices and checkout are pending.</p>
         </form>
       </div>
     </div>
@@ -344,10 +349,12 @@
     <button type="button" class="dismiss" aria-label="Close" data-close><svg width="22" height="22" aria-hidden="true"><use href="#close"/></svg></button>
     <div class="inside">
       <h2 id="faq-title">A few answers.</h2>
-      <details open><summary>Where’s the coffee from?</summary><p>Our coffee comes from México. The café’s dark roast came from Nayarit. Ask us about the current selection before you choose a bag.</p></details>
+      <details open><summary>How do I buy wholesale beans?</summary><p>Tell us about your business and how much coffee you use. You can request samples before choosing a coffee. Approved partners can sign in to reorder. <button class="under" data-open="apply">Apply for wholesale</button></p></details>
+      <details><summary>Where can I find CAFÉX?</summary><p>For coffee at home, <a href="../../#shop" data-close class="under">shop online</a>. To see us in person, <a href="../../events/" data-close class="under">find an event</a>. You can also <a href="../../cannery/" data-close class="under">explore the Cannery</a>.</p></details>
+      <details><summary>Where’s the coffee from?</summary><p>Our coffee comes from México. The dark roast at our original café came from Nayarit. Ask us about the current selection before you choose a bag.</p></details>
       <details><summary>Whole bean or ground?</summary><p>If you have a grinder, whole beans let you adjust the grind to your brewer. Choose ground if you’d like to skip that step.</p></details>
       <details><summary>How do drip bags work?</summary><p>You only need a mug and hot water. <button class="under" data-open="guide">See the brew guide</button></p></details>
-      <details><summary>Can I order samples for my business?</summary><p>Include the coffees you’re considering, your address and expected monthly volume. <button class="under" data-open="samples">Request samples</button></p></details>
+      <details><summary>Can I order samples for my business?</summary><p>Include the coffees you’re considering, your shipping address and how much you brew each week. <button class="under" data-open="samples">Request samples</button></p></details>
       <details><summary>Can we use our own branding?</summary><p>Choose private label or custom packaging on the wholesale application. Include your quantities and target date so the team can discuss options.</p></details>
       <details><summary>Can I book the coffee bar?</summary><p>Tell us the location, date and guest count for your party, wedding or company event. <button class="under" data-open="event">Start an inquiry</button></p></details>
       <details><summary>When do subscriptions start?</summary><p>The program is coming soon. <button class="under" data-list="subscriptions">Get launch updates</button></p></details>
@@ -363,7 +370,7 @@
           <label>Your name<input name="name" required autocomplete="name"></label>
           <label>Email<input name="email" type="email" required autocomplete="email"></label>
         </div>
-        <label>Topic<select name="topic"><option>Coffee</option><option>Wholesale</option><option>Merch</option><option>Events</option><option>Shipping and returns</option><option>Press</option></select></label>
+        <label>Topic<select name="topic"><option>Coffee</option><option>Wholesale</option><option>The Cannery</option><option>Merch</option><option>Events</option><option>Shipping and returns</option><option>Press</option></select></label>
         <label>Your message<textarea name="message" rows="3" required></textarea></label>
         <button type="submit" class="pill">Preview message <svg aria-hidden="true" class="arrow"><use href="#arrow"/></svg></button>
         <p class="fine">Demo only. Use sample details. Nothing is sent or saved.</p>
@@ -372,7 +379,7 @@
     </div>
   </dialog>
 
-  <script src="../../buyer.js?v=event1"></script>
-  <script src="../../shop.js?v=event1"></script>
+  <script src="../../buyer.js?v=beans1"></script>
+  <script src="../../shop.js?v=beans1"></script>
 </body>
 </html>

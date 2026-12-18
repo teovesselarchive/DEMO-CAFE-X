@@ -21,7 +21,7 @@
 .bill-name,.next-title,.roll-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .bill-name{margin:clamp(20px,2vw,48px) 0 .6em}
 .bill-name :is(h2,h3){font-size:clamp(34px,4.3vw,100px)}
-.bill-name .arrow{width:clamp(23px,2.6vw,56px);height:auto;flex:none;transform:rotate(-32deg)}
+.bill-name .arrow{width:clamp(23px,2.6vw,56px);height:clamp(18px,2vw,42px);flex:none;transform:rotate(-32deg)}
 .bill p{max-width:34ch;font-size:clamp(16px,1.33vw,26px)}
 .booking-band{padding:var(--gutter) var(--margin);display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--pink);color:var(--ink);--accent:var(--red);--ink-on-accent:var(--paper);--type:var(--ink);--tone:var(--paper)}
 .booking-band h2,.next-title h2,.roll-head h2{font-size:clamp(48px,6.1vw,150px)}
@@ -97,7 +97,7 @@
  .bill-art img{aspect-ratio:1.45}
  .bill-art .print-mark{width:23%;right:-4%;bottom:-8%}
  .bill-name :is(h2,h3){font-size:clamp(42px,10vw,68px)}
- .bill-name .arrow{width:30px}
+ .bill-name .arrow{width:30px;height:23px}
  .bill p{max-width:44ch;font-size:17px}
  .roll-head,.next-title{align-items:start;flex-direction:column;gap:6px}
  .roll-head .under,.next-title .under{padding-bottom:4px}
@@ -106,7 +106,7 @@
  .event-next .bill-art .print-mark{width:30%}
  .event-next .bill-name{gap:5px;margin-top:16px}
  .event-next .bill-name h3{font-size:6.6vw}
- .event-next .bill-name .arrow{width:4.5vw}
+ .event-next .bill-name .arrow{width:4.5vw;height:3.5vw}
 }
 @media(max-width:480px){
  .lineup-top h1{font-size:19vw;line-height:.93}
@@ -127,3 +127,15 @@
 
 .event-site main .event-lead .lead-art:focus-within{z-index:1}
 .event-site .event-lead .lead-art button:focus-visible{outline:3px solid white;outline-offset:-8px}
+
+/* CAFÉX Cannery */
+.event-site.can-page{--tone:var(--green);--type:var(--paper);--accent:var(--sun);--ink-on-accent:var(--ink)}
+.can-page .event-intro h1{font-size:min(8.65vw,232px)}
+.can-page .lead-art img{object-position:center 55%}
+.can-page .event-note .under{margin-top:1em;color:var(--red)}
+.can-page .booking-band h2{font-size:clamp(42px,4.8vw,120px);text-wrap:balance}
+.can-page .booking-band .actions{flex-wrap:wrap}
+@media(max-width:760px){
+ .can-page .event-intro h1{font-size:18.8vw}
+ .can-page .lead-art{aspect-ratio:1.08}
+}

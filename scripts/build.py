@@ -41,6 +41,7 @@ FILES=[
   "buyer.css",
   "buyer.js",
   "index.html",
+  "cannery/index.html",
   "events/index.html",
   "events/cafeton/index.html",
   "events/pop-ups/index.html",

@@ -1,12 +1,14 @@
-# CAFÉX | Wholesale and retail preview
+# CAFÉX | Wholesale coffee and online shop preview
 
 Open index.html in a browser. The page uses plain HTML, CSS and JavaScript. The fonts and pictures are local. For directory links, run `python3 -m http.server 8080` from the project root and open http://localhost:8080/.
 
 ## What to try
 
-- Wholesale opens the trade section. Try the application and sample request with fictional details. Shipping information only appears for samples.
+- Wholesale beans are the primary offer. The hero links to wholesale and the online shop, with secondary links to the Cannery and events. Wholesale opens the trade section. Try the application and sample request with fictional details. Shipping information only appears for samples.
 - Wholesale login opens a simulated approved buyer account. Add a third case to see the example case rate change. Review and edit the draft, then exit the account to clear it.
-- Shop lets visitors switch between coffee and merchandise. The retail bag and wholesale draft stay separate.
+- Shop lets home brewers switch between coffee and merchandise. The consumer bag and wholesale draft stay separate.
+- Open cannery/index.html for CAFÉX canned drinks and a preselected Cannery inquiry. Cans are shown at events. Online orders for individual café drinks are outside this preview.
+- The original 7th & K café is part of the history. In-person visits are directed to events.
 - Cultura includes the CAFÉX story, event photos and an event inquiry.
 - Open events/index.html for the full lineup. The three detail pages are events/cafeton/index.html, events/pop-ups/index.html and events/after-dark/index.html. They use events.css with the shared styles, menu, gallery and demo dialogs. Use a static server for directory links.
 

@@ -5,13 +5,13 @@
 web
 
 ## Users and purpose
-Sacramento café visitors choosing drinks and food, finding hours and directions, or asking about catering. This is a demo redesign of hechoencafex.com for Vessel Archive.
+CAFÉX supplies Mexican coffee beans to businesses. Put wholesale inquiries, samples and account access first. Keep direct online sales for home brewers easy to find. Show the Cannery and CAFÉX events as separate channels.
 
 ## Product truth
-Mexican coffee from Nayarit; founder's heritage in Zacatecas; pan dulce and the Concha Gigante; fresh juices, matcha, energy infusions, and canned drinks. Original logo and photos are supplied by the source website. All 76 menu items and original routes must remain available. Do not invent claims, awards, merchandise, testimonials, or a backend.
+The Sacramento retail café is closing. Describe 7th & K as the original location in the brand story and direct in-person discovery to events. Keep the Zacatecas roots and the story of the original café’s Nayarit roast. Show canned drinks as an inquiry and event offering. Keep café menu drinks out of online checkout. Preserve the supplied mission statement verbatim.
 
 ## Constraints
-Static GitHub Pages deployment at teovesselarchive/DEMO-CAFE-X, main branch root. Dist mirrors root. Order links go to the existing Toast destination. Forms prepare email drafts. Shop is coming soon. Keep noindex for the demo.
+Static GitHub Pages demo with matching root and dist files. Login, wholesale prices, applications, retail bag and inquiries are previews. Keep noindex, and leave Shopify for the later port. Avoid unconfirmed event venues, dates, pricing, sourcing promises or fulfillment details.
 
 ## Brand commitments
 User explicitly requests a new, energetic Mexican café identity researched from multiple external references. No Camp Cove or Vessel Archive layout, slogans, decorative X marks, or theme switches. Retain the real Café X logo. Design decisions are delegated; execute the rebuild without another approval round.

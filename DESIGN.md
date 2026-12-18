@@ -1,8 +1,8 @@
-# Café X: a café invitation, printed large
+# CAFÉX wholesale coffee
 
-Replacement direction: expressive Mexican café poster lettering, appetizing full-width photography, concha-pink and marigold menu panels, clay red ink, cream paper, and warm cacao. Fraunces is a soft, characterful display serif; DM Sans keeps practical details clear.
+Replacement direction: expressive Mexican café poster lettering, appetizing full-width photography, concha-pink and marigold accents, clay red ink, cream paper, and warm cacao. Fraunces is a soft, characterful display serif; DM Sans keeps practical details clear.
 
-The homepage opens with Café X's own still life as an immersive photographic poster. A small invitation to visit and real offerings ground the scale. Below it, a colorful menu sampler, a concha feature, coffee provenance, real gathering photos, and practical visiting details vary the rhythm. Navigation stays short and visible. No theme control, decorative agency mark, or previous site's tagline.
+The homepage opens with a photographic poster. The primary action is wholesale beans, beside the home coffee shop. Two lighter links lead to the Cannery and events. Follow with wholesale information, Mexican growers, the online shop, the origin story and community photography. Navigation stays short and visible. No theme control, decorative agency mark, or previous site's tagline.
 
 ## External research, October 29, 2026
 - Escape Coffee, Awwwards SOTD May 15, 2024: immersive images and decisive hierarchy. https://www.awwwards.com/sites/escape-coffee ; https://escape.cafe/
@@ -13,7 +13,7 @@ The homepage opens with Café X's own still life as an immersive photographic po
 These are principle references only. No source code, layouts, logos, illustrations, photography, or copy from the reference brands is reused. Café X's own photos and original business content supply the design.
 
 ## Surface and interaction
-Homepage mode: Persuade. Help visitors picture their next cafecito, then discover the menu or order. One short introductory photo reveal; photo hover and tactile buttons; no continuous marquee, scroll hijack, or repeated reveal blocks. Motion respects reduced-motion. Responsive at 320px upward. Contrast, keyboard navigation, menu search, gallery navigation, and actual relative URLs must work.
+Help business owners request samples, apply and reorder. Give home brewers a direct route to coffee and merchandise. Use the former café in historical context only. Motion respects reduced-motion. Responsive at 320px upward. Contrast, keyboard navigation, gallery navigation, and actual relative URLs must work.
 
 ## Language
 English copy throughout; authentic menu item names remain as supplied by Café X. The user explicitly approved this visual direction, so language edits preserve its styling and composition.
