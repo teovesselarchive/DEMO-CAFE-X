@@ -204,7 +204,7 @@
   // Keep the two customer paths distinct, even when changing collections.
   find('[data-merch-jump]')?.addEventListener('click',()=>find('[data-show="merch"]').click());
   all('[data-buy-drip]').forEach(button=>button.addEventListener('click',()=>{
-    if(find('[data-buyer]').dataset.stage!=='login'){show('buyer',button);return;}
+    if(find('[data-buyer]').dataset.stage!=='login' && !paused){show('buyer',button);return;}
     const previous=find('dialog[open]')?opener:button;
     find('[data-product="Drip bags"]').click();
     opener=previous;

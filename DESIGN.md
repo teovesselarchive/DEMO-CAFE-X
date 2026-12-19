@@ -2,7 +2,7 @@
 
 Replacement direction: expressive Mexican café poster lettering, appetizing full-width photography, concha-pink and marigold accents, clay red ink, cream paper, and warm cacao. Fraunces is a soft, characterful display serif; DM Sans keeps practical details clear.
 
-The homepage opens with a photographic poster. The primary action is wholesale beans, beside the home coffee shop. Two lighter links lead to the Cannery and events. Follow with wholesale information, Mexican growers, the online shop, the origin story and community photography. Navigation stays short and visible. No theme control, decorative agency mark, or previous site's tagline.
+The homepage opens with a panoramic illustration of a Nayarit coffee farm. The primary action is wholesale beans, beside the home coffee shop. The narrow green strip links to the Cannery, events and the CAFÉX story. Keep text links stationary. Use the Instagram glyph beside the handle in La cultura. Follow with wholesale information, Mexican growers, the online shop, the origin story and community photography. Navigation stays short and visible. No theme control, decorative agency mark, or previous site's tagline.
 
 ## External research, October 29, 2026
 - Escape Coffee, Awwwards SOTD May 15, 2024: immersive images and decisive hierarchy. https://www.awwwards.com/sites/escape-coffee ; https://escape.cafe/

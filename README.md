@@ -4,7 +4,7 @@ Open index.html in a browser. The page uses plain HTML, CSS and JavaScript. The 
 
 ## What to try
 
-- Wholesale beans are the primary offer. The hero links to wholesale and the online shop, with secondary links to the Cannery and events. Wholesale opens the trade section. Try the application and sample request with fictional details. Shipping information only appears for samples.
+- Wholesale beans are the primary offer. The hero links to wholesale and the online shop, with secondary links to the Cannery and events. Wholesale and Shop open wholesale/index.html and shop/index.html. Try the application and sample request with fictional details. Shipping information only appears for samples.
 - Wholesale login opens a simulated approved buyer account. Add a third case to see the example case rate change. Review and edit the draft, then exit the account to clear it.
 - Shop lets home brewers switch between coffee and merchandise. The consumer bag and wholesale draft stay separate.
 - Open cannery/index.html for CAFÉX canned drinks and a preselected Cannery inquiry. Cans are shown at events. Online orders for individual café drinks are outside this preview.
@@ -16,11 +16,11 @@ The forms never send data. No credentials, buyer records, orders or payments are
 
 ## Editing
 
-Edit index.html for copy and product options. Poster styling and responsive rules live in poster.css. Shop interactions and forms use shop.js. The order preview uses buyer.css and buyer.js. The archived restaurant design is on the archive/restaurant-ed244ec branch of teovesselarchive/DEMO-CAFE-X.
+Edit the shared product options in index.html and shop/index.html together. The base styles are in poster.css. The illustration layout and navigation use print.css. Shop interactions and forms use shop.js. The order preview uses buyer.css and buyer.js. The archived restaurant design is on the archive/restaurant-ed244ec branch of teovesselarchive/DEMO-CAFE-X.
 
 ## Later Shopify port
 
-Keep the header and footer shared. Move the photo opener, trade invitation, product shelf, origin story and event gallery into distinct editable theme sections. Give each section its own heading, media and link settings. Retain the three main navigation anchors.
+Keep the header and footer shared. Move the illustrated opener, trade invitation, product shelf, origin story and event gallery into distinct editable theme sections. Give each section its own heading, media and link settings. Retain the three main navigation anchors.
 
 Replace the demo product data, local bag and forms with actual catalog variants, cart, checkout, approved application and event workflows. Replace the simulated wholesale account and all static rates with authenticated customer access and buyer-specific pricing. Confirm the current sourcing, products, rates, imagery and event details with CAFÉX before launch. No Shopify store connection is included here.
 
@@ -33,7 +33,7 @@ Fraunces and DM Sans are bundled under the SIL Open Font License. Both licenses 
 
 ## Raíces edition
 
-The two paths on the opening photo jump directly to wholesale and retail. The story begins with growers and processing in Nayarit. The next chapters follow a café de olla to Sacramento, explore day parties and After Dark, and include an eleven-image gallery. Use the arrow keys, swipe, or select a photo. The drip bag guide, contact, waitlists and newsletter are local simulations. Programs marked coming soon have no confirmed launch dates. No upcoming events, supplier names, customer quotes or production terms have been invented. The review section stays hidden until approved quotes are supplied.
+The illustrated opening links to the wholesale and home coffee pages. The story begins with growers and processing in Nayarit. The next chapters follow a café de olla to Sacramento, explore day parties and After Dark, and include a twelve-image gallery with an Instagram link. Use the arrow keys, swipe, or select a photo. The drip bag guide, contact, waitlists and newsletter are local simulations. Programs marked coming soon have no confirmed launch dates. No upcoming events, supplier names, customer quotes or production terms have been invented. The review section stays hidden until approved quotes are supplied.
 
 ## Editorial references
 
