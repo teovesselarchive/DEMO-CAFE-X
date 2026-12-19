@@ -280,7 +280,6 @@
     if(find('#retail-switch')) find('#retail-switch').hidden=!active;
     find('.login').firstChild.textContent=active?'Quick order ':paused?'Resume order ':'Wholesale login ';
     find('.bag-link').hidden=active;
-    find('#account-note').hidden=!active;
     all('[data-product]').forEach(button=>button.disabled=active);
     find('#selection').hidden=active;
     all('[data-buy-drip]').forEach((b,i)=>b.innerHTML=active?'Open quick order':dripLabels[i]);

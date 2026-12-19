@@ -275,8 +275,6 @@ dialog h2{color:var(--red);font-size:clamp(41px,4.5vw,60px);line-height:1;margin
 .pathway:hover{background:var(--green);color:var(--paper)}
 .pathway:hover .arrow{transform:translateX(3px)}
 .pathway:focus-visible,.pill:focus-visible{outline:3px solid var(--paper);box-shadow:0 0 0 7px var(--ink);outline-offset:1px}
-#account-note{padding:.2rem var(--margin);background:var(--green);color:var(--paper);display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap}
-#account-note button{color:var(--sun)}
 /* The first spread pairs the regional story with the coffee origin map. */
 .harvest-intro{display:grid;grid-template-columns:48% 52%;align-items:end;overflow:hidden;color:var(--green)}
 .farm-copy{padding:clamp(50px,5.5vw,146px) 1.8vw clamp(38px,4.6vw,132px) var(--margin);align-self:center}
@@ -502,7 +500,6 @@ details p{color:var(--ink);font-size:clamp(16px,1.18vw,23px);line-height:1.55;ma
  .controls{padding:16px 12px;gap:10px}
  .controls button{width:42px;height:42px}
  #viewer img{height:56dvh}
- #account-note{font-size:14px;gap:6px 15px}
 }
 @media(max-width:480px){
  .invitation{gap:9px}
