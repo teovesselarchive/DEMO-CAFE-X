@@ -13,6 +13,7 @@ FILES=[
   "assets/cx-party.webp",
   "assets/cx-pop.webp",
   "assets/nayarit.svg",
+  "assets/nayarit-map.svg",
   "assets/caf-de-olla.webp",
   "assets/cx-cafeton.webp",
   "assets/cx-product-1.webp",

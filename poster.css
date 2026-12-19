@@ -277,7 +277,7 @@ dialog h2{color:var(--red);font-size:clamp(41px,4.5vw,60px);line-height:1;margin
 .pathway:focus-visible,.pill:focus-visible{outline:3px solid var(--paper);box-shadow:0 0 0 7px var(--ink);outline-offset:1px}
 #account-note{padding:.2rem var(--margin);background:var(--green);color:var(--paper);display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap}
 #account-note button{color:var(--sun)}
-/* The first spread pairs the regional story with the orchard print. */
+/* The first spread pairs the regional story with the coffee origin map. */
 .harvest-intro{display:grid;grid-template-columns:48% 52%;align-items:end;overflow:hidden;color:var(--green)}
 .farm-copy{padding:clamp(50px,5.5vw,146px) 1.8vw clamp(38px,4.6vw,132px) var(--margin);align-self:center}
 .farm-copy h2{font-size:clamp(54px,6.62vw,165px);line-height:.98;letter-spacing:-.057em}
@@ -287,8 +287,8 @@ dialog h2{color:var(--red);font-size:clamp(41px,4.5vw,60px);line-height:1;margin
 .copy em{font-weight:580;letter-spacing:0}
 .farm-copy .under{margin-top:1em;gap:.65em}
 .farm-copy .arrow{transform:rotate(90deg);width:1.25em}
-.orchard{width:100%;align-self:stretch;display:flex;align-items:end}
-.orchard img{width:100%;height:auto}
+.origin-map{width:100%;align-self:center;padding-block:2.7vw}
+.origin-map img{width:100%;height:auto}
 .route{color:var(--paper);background:#214e3e;padding:clamp(48px,5.5vw,140px) var(--margin) clamp(44px,5.8vw,162px)}
 .route-wrap{display:flex;justify-content:space-between;gap:3vw;align-items:end;padding-bottom:2.8vw;border-bottom:1px solid #fff3dc65}
 .route .label,.spot{color:var(--sun)}
@@ -440,7 +440,7 @@ details p{color:var(--ink);font-size:clamp(16px,1.18vw,23px);line-height:1.55;ma
  .farm-copy{padding:50px var(--margin) 0;width:100%}
  .farm-copy .copy{max-width:50ch}
  .farm-copy h2{font-size:clamp(46px,13.1vw,85px)}
- .orchard{margin-top:10px}
+ .origin-map{padding-block:0 clamp(30px,7vw,48px)}
  .route{padding:45px var(--margin)}
  .route h2{font-size:clamp(40px,11vw,72px);max-width:11ch}
  .route-wrap{display:block;border:0;padding:0}
